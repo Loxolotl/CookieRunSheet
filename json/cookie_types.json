@@ -1,0 +1,10 @@
+[
+  { "id": "ambush", "name": "Ambush", "blurb": "Strikes from the mid or rear line, weaving through danger — untouchable while unleashing skills." },
+  { "id": "bomber", "name": "Bomber", "blurb": "Devastates clustered foes with wide bursts of damage, trading defense for raw destructive power." },
+  { "id": "charge", "name": "Charge", "blurb": "Wades into the frontline, soaking up hits while dealing steady damage of its own." },
+  { "id": "defense", "name": "Defense", "blurb": "Anchors the front line, shrugging off blows and drawing enemy attention away from allies." },
+  { "id": "healing", "name": "Healing", "blurb": "Keeps the party standing, mending wounds and stabilizing the fight from a safe distance." },
+  { "id": "magic", "name": "Magic", "blurb": "Bends fate with spellwork, debuffing foes or empowering allies from behind the front line." },
+  { "id": "ranged", "name": "Ranged", "blurb": "Peppers the battlefield from afar, chipping away at enemies before they can close the distance." },
+  { "id": "support", "name": "Support", "blurb": "Turns the tide with buffs, utility and battlefield tricks rather than raw damage." }
+]

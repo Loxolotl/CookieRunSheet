@@ -1,0 +1,12 @@
+[
+  { "id": "searing_raspberry", "name": "Searing Raspberry", "stat": "ATK", "bonus": "Equip 3: +3% ATK · Equip 5: +5% ATK" },
+  { "id": "hard_walnut", "name": "Hard Walnut", "stat": "DEF", "bonus": "Equip 3: +3% DEF · Equip 5: +5% DEF" },
+  { "id": "healthy_peanut", "name": "Healthy Peanut", "stat": "HP", "bonus": "Equip 2: +3% HP · Equip 5: +5% HP" },
+  { "id": "bouncy_caramel", "name": "Bouncy Caramel", "stat": "ATK SPD", "bonus": "Equip 2: +1% ATK SPD · Equip 5: +2% ATK SPD" },
+  { "id": "juicy_apple_jelly", "name": "Juicy Apple Jelly", "stat": "CRIT%", "bonus": "Equip 5: +5% CRIT%" },
+  { "id": "solid_almond", "name": "Solid Almond", "stat": "DMG Resist", "bonus": "Equip 5: +5% DMG Resist" },
+  { "id": "hearty_hazelnut", "name": "Hearty Hazelnut", "stat": "CRIT Resist", "bonus": "Equip 2: +10% CRIT Resist · Equip 5: +20% CRIT Resist" },
+  { "id": "swift_chocolate", "name": "Swift Chocolate", "stat": "Cooldown", "bonus": "Equip 5: -5% Cooldown" },
+  { "id": "sweet_candy", "name": "Sweet Candy", "stat": "Amplify Buff", "bonus": "Equip 2: +1% Amplify Buff · Equip 5: +2% Amplify Buff" },
+  { "id": "fresh_kiwi", "name": "Fresh Kiwi", "stat": "Debuff Resist", "bonus": "Equip 2: +3% Debuff Resist · Equip 5: +5% Debuff Resist" }
+]
